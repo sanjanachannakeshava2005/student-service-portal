@@ -1,0 +1,5 @@
+{
+  "name": "Student Service Portal",
+  "description": "A full-stack portal for student registration, course enrollment, and administrative management.",
+  "requestFramePermissions": []
+}
